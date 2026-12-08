@@ -1,4 +1,2 @@
 two
-22 same as four.txt
-abc
-now I committed it.
+this is development
